@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - TechEnd</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/product-detail.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <a href="../index.html" class="logo-text">TechEnd</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <div class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                    <a href="cart.html" class="cart-link">View Cart</a>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a>
+            <span> / </span>
+            <a href="products.html">Products</a>
+            <span> / </span>
+            <span id="breadcrumbName">Product</span>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="detail-layout">
+                <!-- Product Image & Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <span id="productImage" class="product-emoji">📱</span>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <div class="product-header">
+                        <h1 id="productName">Product Name</h1>
+                        <div class="rating-section">
+                            <span class="stars">★★★★★</span>
+                            <span id="ratingText">(0 reviews)</span>
+                        </div>
+                    </div>
+
+                    <div class="price-section">
+                        <h2 id="productPrice">$0.00</h2>
+                        <span id="stockStatus" class="stock-status in-stock">In Stock</span>
+                    </div>
+
+                    <p id="productDescription" class="description">Product description will appear here.</p>
+
+                    <!-- Storage Selection -->
+                    <div id="storageSection" class="option-section" style="display: none;">
+                        <label>Storage:</label>
+                        <div class="option-buttons" id="storageOptions"></div>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div id="colorSection" class="option-section" style="display: none;">
+                        <label>Color:</label>
+                        <div class="option-buttons" id="colorOptions"></div>
+                    </div>
+
+                    <!-- Quantity Selection -->
+                    <div class="quantity-section">
+                        <label>Quantity:</label>
+                        <div class="quantity-control">
+                            <button id="decreaseQty" class="qty-btn">−</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10">
+                            <button id="increaseQty" class="qty-btn">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button id="addToCartBtn" class="btn btn-primary">Add to Cart</button>
+                        <button id="wishlistBtn" class="btn btn-secondary">❤ Wishlist</button>
+                    </div>
+
+                    <!-- Key Features -->
+                    <div class="key-features">
+                        <h3>Key Features</h3>
+                        <ul id="keyFeatures">
+                            <li>Feature will appear here</li>
+                        </ul>
+                    </div>
+
+                    <!-- Warranty Info -->
+                    <div class="warranty-info">
+                        <span class="warranty-icon">🛡️</span>
+                        <span id="warrantyText">1 Year Limited Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Specifications -->
+    <section class="specifications">
+        <div class="container">
+            <h2>Detailed Specifications</h2>
+            <div class="specs-layout">
+                <div id="specsContainer" class="specs-grid">
+                    <!-- Specifications will be generated here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Related Products</h2>
+            <div class="products-grid" id="relatedProductsGrid">
+                <!-- Related products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to get latest offers and product updates</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about-section">
+                    <h4>About TechEnd</h4>
+                    <p>Premium Apple gadgets retailer with competitive pricing and trusted service.</p>
+                </div>
+                <div class="footer-column">
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <div class="footer-section">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms & Conditions</a></li>
+                            <li><a href="shipping-policy.html">Shipping Policy</a></li>
+                            <li><a href="returns.html">Returns & Refunds</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact Us</h4>
+                        <p>Email: <a href="mailto:info@techend.com">info@techend.com</a></p>
+                        <p>Phone: +1 234 567 8900</p>
+                        <p>123 Tech Street, Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechEnd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/product-detail.js"></script>
+</body>
+</html>

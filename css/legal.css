@@ -1,0 +1,74 @@
+/* ========== LEGAL PAGES STYLING ========== */
+.legal-content {
+    padding: 60px 20px;
+    background: white;
+    min-height: 60vh;
+}
+
+.legal-text {
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.legal-text h2 {
+    font-size: 1.5rem;
+    margin: 40px 0 20px 0;
+    color: #000;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.legal-text h3 {
+    font-size: 1.2rem;
+    margin: 25px 0 15px 0;
+    color: #333;
+}
+
+.legal-text p {
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 1rem;
+}
+
+.legal-text ul,
+.legal-text ol {
+    margin: 20px 0 20px 40px;
+    color: #555;
+}
+
+.legal-text li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.legal-text strong {
+    color: #000;
+    font-weight: 600;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .legal-content {
+        padding: 40px 20px;
+    }
+
+    .legal-text h2 {
+        font-size: 1.3rem;
+        margin: 30px 0 15px 0;
+    }
+
+    .legal-text h3 {
+        font-size: 1.1rem;
+    }
+
+    .legal-text p,
+    .legal-text li {
+        font-size: 0.95rem;
+    }
+
+    .legal-text ul,
+    .legal-text ol {
+        margin-left: 20px;
+    }
+}

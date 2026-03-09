@@ -1,0 +1,179 @@
+/* ========== ABOUT PAGE STYLING ========== */
+.about-content {
+    padding: 60px 20px;
+    background: white;
+}
+
+.about-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.about-intro h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.about-intro p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ========== MISSION CARDS ========== */
+.about-mission {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.mission-card {
+    background: linear-gradient(135deg, #f5f5f5, #e8e8e8);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.mission-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.mission-icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.mission-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.mission-card p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* ========== STATISTICS ========== */
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #000, #333);
+    border-radius: 12px;
+}
+
+.stat {
+    text-align: center;
+    color: white;
+}
+
+.stat h3 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.stat p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ========== COMMITMENT LIST ========== */
+.about-commitment {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-commitment h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #000;
+    text-align: center;
+}
+
+.commitment-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.commitment-list li {
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f5f5, #f9f9f9);
+    border-left: 4px solid #000;
+    border-radius: 8px;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.6;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.commitment-list li:hover {
+    transform: translateX(10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .about-content {
+        padding: 40px 20px;
+    }
+
+    .about-intro h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-mission {
+        gap: 25px;
+        margin-bottom: 50px;
+    }
+
+    .mission-card {
+        padding: 30px;
+    }
+
+    .mission-icon {
+        font-size: 2.5rem;
+    }
+
+    .about-stats {
+        padding: 40px 20px;
+        margin-bottom: 50px;
+    }
+
+    .stat h3 {
+        font-size: 2rem;
+    }
+
+    .commitment-list {
+        grid-template-columns: 1fr;
+    }
+
+    .about-commitment h2 {
+        font-size: 1.8rem;
+    }
+}
